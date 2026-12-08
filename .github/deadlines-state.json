@@ -49,22 +49,6 @@
    "exact_time": false
   },
   {
-   "uid": "event-assignment-1466437",
-   "name": "Week 15  Macronutrients Self -Assessment Quiz",
-   "course": "BIOCHEM",
-   "due": "2026-11-23T23:59:00-05:00",
-   "url": "https://touro.instructure.com/calendar?include_contexts=course_168928&month=11&year=2026#assignment_1466437",
-   "exact_time": false
-  },
-  {
-   "uid": "event-assignment-1466463",
-   "name": "Week 15 Vitamins and iron Self-Assessment Quiz",
-   "course": "BIOCHEM",
-   "due": "2026-11-23T23:59:00-05:00",
-   "url": "https://touro.instructure.com/calendar?include_contexts=course_168928&month=11&year=2026#assignment_1466463",
-   "exact_time": false
-  },
-  {
    "uid": "event-assignment-1447633",
    "name": "Canvas Behavioral Medicine Quiz",
    "course": "PHYS DIAG",
@@ -105,10 +89,26 @@
    "exact_time": true
   },
   {
+   "uid": "event-assignment-1466437",
+   "name": "Week 15  Macronutrients Self -Assessment Quiz",
+   "course": "BIOCHEM",
+   "due": "2026-12-07T16:00:00-05:00",
+   "url": "https://touro.instructure.com/calendar?include_contexts=course_168928&month=12&year=2026#assignment_1466437",
+   "exact_time": true
+  },
+  {
+   "uid": "event-assignment-1466463",
+   "name": "Week 15 Vitamins and iron Self-Assessment Quiz",
+   "course": "BIOCHEM",
+   "due": "2026-12-07T16:00:00-05:00",
+   "url": "https://touro.instructure.com/calendar?include_contexts=course_168928&month=12&year=2026#assignment_1466463",
+   "exact_time": true
+  },
+  {
    "uid": "event-assignment-1466492",
    "name": "Week 17 Nitrogen balance and Urea Self-Assessment Quiz",
    "course": "BIOCHEM",
-   "due": "2026-12-07T08:00:00-05:00",
+   "due": "2026-12-07T16:00:00-05:00",
    "url": "https://touro.instructure.com/calendar?include_contexts=course_168928&month=12&year=2026#assignment_1466492",
    "exact_time": true
   },
@@ -116,7 +116,7 @@
    "uid": "event-assignment-1466488",
    "name": "Week 18 AA Inborn and Heme Self-Assessment Quiz",
    "course": "BIOCHEM",
-   "due": "2026-12-07T08:00:00-05:00",
+   "due": "2026-12-07T16:00:00-05:00",
    "url": "https://touro.instructure.com/calendar?include_contexts=course_168928&month=12&year=2026#assignment_1466488",
    "exact_time": true
   },
@@ -124,7 +124,7 @@
    "uid": "event-assignment-1466430",
    "name": "Week 18 Purine and pyrimidine Self-Assessment Quiz",
    "course": "BIOCHEM",
-   "due": "2026-12-07T08:00:00-05:00",
+   "due": "2026-12-07T16:00:00-05:00",
    "url": "https://touro.instructure.com/calendar?include_contexts=course_168928&month=12&year=2026#assignment_1466430",
    "exact_time": true
   },
