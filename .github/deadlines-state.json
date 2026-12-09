@@ -1,22 +1,6 @@
 {
  "events": [
   {
-   "uid": "event-assignment-1470601",
-   "name": "Week 14a Quiz Physio I GI Physiology",
-   "course": "PHYSIO",
-   "due": "2026-11-08T23:59:00-05:00",
-   "url": "https://touro.instructure.com/calendar?include_contexts=course_168930&month=11&year=2026#assignment_1470601",
-   "exact_time": false
-  },
-  {
-   "uid": "event-assignment-1470617",
-   "name": "Week 14b Quiz Physio I GI Physiology",
-   "course": "PHYSIO",
-   "due": "2026-11-08T23:59:00-05:00",
-   "url": "https://touro.instructure.com/calendar?include_contexts=course_168930&month=11&year=2026#assignment_1470617",
-   "exact_time": false
-  },
-  {
    "uid": "event-assignment-1573281",
    "name": "Pre-Lab 15 Quiz - Clinical Lymphathics & Lumbar",
    "course": "OMM",
