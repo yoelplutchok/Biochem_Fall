@@ -1,14 +1,6 @@
 {
  "events": [
   {
-   "uid": "event-assignment-1470621",
-   "name": "Week 15 Quiz Physio I GI Physiology",
-   "course": "PHYSIO",
-   "due": "2026-11-15T23:59:00-05:00",
-   "url": "https://touro.instructure.com/calendar?include_contexts=course_168930&month=11&year=2026#assignment_1470621",
-   "exact_time": false
-  },
-  {
    "uid": "event-assignment-1466494",
    "name": "Week 12 Cholesterol and lipoprotein Self-Assessment Quiz",
    "course": "BIOCHEM",
